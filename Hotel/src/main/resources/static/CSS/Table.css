@@ -1,0 +1,100 @@
+/* MAIN CONTAINER — fixed height, no scroll */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 5% auto;
+    border: 2px solid whitesmoke;
+    padding: 15px;
+    height: 500px;
+    overflow: hidden;
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 10px;
+    backdrop-filter: blur(4px);
+	background-color: rgb(62, 129, 242);
+}
+
+/* PAGE HEADING — STICKY */
+.container-heading {
+    height: 75px;
+    border: 2px solid whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+	background: linear-gradient(90deg, hsla(33, 100%, 53%, 1) 0%, hsla(58, 100%, 68%, 1) 100%);
+			    -webkit-background-clip: text;
+			    -webkit-text-fill-color: transparent;
+			    font-weight: bold;
+				align-items: center;
+			font-size: 25px;
+
+    position: sticky;
+   
+	background-color: rgb(62, 129, 242);
+    
+    border-radius: 8px;
+}
+
+/* TABLE WRAPPER — allows both scroll directions */
+.table-box {
+    height: calc(100% - 70px);
+    margin-top: 15px;
+
+    overflow-y: auto;     /* vertical scroll */
+    overflow-x: auto;     /* horizontal scroll */
+
+    border-radius: 8px;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 18px;
+    color: whitesmoke;
+
+    /* IMPORTANT FOR RESPONSIVENESS */
+    min-width: max-content;   /* Allows table to expand naturally */
+}
+
+/* TABLE HEADER — STICKY */
+th {
+    border: 1px solid red;
+    padding: 12px;
+    background: rgba(0, 0, 0, 0.85);
+    text-align: center;
+    font-weight: 600;
+
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    backdrop-filter: blur(5px);
+}
+
+/* TABLE CELLS */
+td {
+    border: 1px solid white;
+    padding: 10px;
+    text-align: center;
+}
+
+/* ROW HOVER */
+tbody tr:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 600px) {
+    .container-heading {
+        font-size: 18px;
+        height: 45px;
+    }
+
+    table {
+        font-size: 16px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Available Rooms</title>
+    <link rel="stylesheet" th:href="@{/CSS/Header.css}">
+    <link rel="stylesheet" th:href="@{/CSS/Table.css}">
+</head>
+<body style="background-image: url('/Images/BlueOcean.jpg');">
+
+    <!-- Header fragment -->
+    <div th:replace="Header :: header"></div>
+
+    <div class="container">
+        <h2>
+            Available Rooms: 
+            <span th:text="${totalRooms - available.size()}"></span> / <span th:text="${totalRooms}"></span>
+        </h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Room Number</th>
+                    <th>Booking Date</th>
+                    <th>Leaving Date</th>
+                    <th>Booking Time</th>
+                    <th>Leaving Time</th>
+                    <th>Guest Details</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr th:each="room : ${available}">
+                    <td th:text="${room.roomId}"></td>
+                    <td th:text="${room.bookingDate}"></td>
+                    <td th:text="${room.leavingDate}"></td>
+                    <td th:text="${room.bookingTime}"></td>
+                    <td th:text="${room.leavingTime}"></td>
+                    <td>
+                        <ul>
+                            <li th:each="guest : ${room.guests}" th:text="${guest.name}"></li>
+                        </ul>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>

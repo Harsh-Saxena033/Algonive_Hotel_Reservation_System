@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+	
+ <head>
+	<link rel="stylesheet" th:href="@{/CSS/Header.css}">
+	<link rel="stylesheet" th:href="@{/CSS/Table.css}">
+ </head>
+	
+   <body style="background-image: url('/Images/BlueOcean.jpg');">
+	  
+	  <div th:replace="Header :: header"></div>
+	  
+	  
+	  <div class="container" >
+		<div class="container-heading" >
+		  <h1 >All-Booking-Deatils</h1></div>
+		<table class="tb" > 
+		    <thead >
+		        <tr class="tr">
+					<th>Room-Number</th>
+		            <th>Booking-Date</th>
+		            <th>Entry-Time</th>
+		            <th>Leaving-Date</th>
+		            <th>Leaving-Time</th>
+		            <th>Guest-Name</th>
+		            <th>Guest-Address</th>
+					<th>Guest-Contact</th>
+		            
+		        </tr>
+		    </thead>
+
+		    <tbody>
+		        <tr class="tr" th:each="room : ${bookings}">
+					<td class="td" style="margin-left: 10px;" th:text="${room.roomId}">Room-Number</td>
+		            <td class="td" th:text="${room.bookingDate}">BookingDate</td>
+		            <td class="td" th:text="${room.bookingTime}">BookingTime</td>
+		            <td class="td" th:text="${room.leavingDate}">LeavingDate</td>
+		            <td class="td"th:text="${room.leavingTime}">LeavingTime</td>
+
+					<td class="td">
+					                <ul>
+					                    <li th:each="g : ${room.guests}" th:text="${g.name}"></li>
+					                </ul>
+					            </td>
+
+					      <td class="td">
+					                <ul>
+					                    <li th:each="g : ${room.guests}" th:text="${g.address}"></li>
+					                </ul>
+					      </td>		
+						  
+						  <td class="td">
+							  <ul>
+								 <li th:each="g: ${room.guests}" th:text="${g.contactNumber}"></li>
+							  </ul>
+						  </td>
+		        </tr>
+		    </tbody>
+		</table>
+	  </div>
+   </body>
+</html>

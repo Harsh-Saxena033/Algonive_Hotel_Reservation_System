@@ -1,0 +1,93 @@
+.container{
+	height: 470px;
+	width: 600px;
+	margin-left:30%;
+	margin-top:10%;
+	border: 2px solid whitesmoke;
+	background-color: rgb(62, 129, 242);
+	border-radius: 13px;
+}
+
+h1{
+	background: linear-gradient(90deg, hsla(33, 100%, 53%, 1) 0%, hsla(58, 100%, 68%, 1) 100%);
+	    -webkit-background-clip: text;
+	    -webkit-text-fill-color: transparent;
+	    font-weight: bold;
+		align-items: center;
+		font-size: 30px;
+}
+
+.form{
+	display: flex;
+	justify-content: center;
+	flex-direction: column;
+	
+}
+
+.heading{
+	display: flex;
+	
+	filter: blur();
+	justify-content: center;
+	
+	border-bottom: 1px solid whitesmoke;
+	height: 70px;
+}
+
+.tr{
+	display: flex;
+	justify-content: start;
+	
+	
+	align-items: center;
+	
+	width: 100%;
+	height: 55px;
+}
+
+.tb{
+	display: flex;
+	flex-direction: row;
+	justify-content: end;
+	align-items: center;
+	
+	width: 100%;
+	height: 55px;
+}
+button{
+	margin-left: 75%;
+	width: 120px;
+	height: 50px;
+	border-radius:9px ;
+	border: 3px solid greenyellow;
+	background: hsla(217, 100%, 50%, 1);
+
+	background: linear-gradient(90deg, hsla(217, 100%, 50%, 1) 0%, hsla(186, 100%, 69%, 1) 100%);
+
+	background: -moz-linear-gradient(90deg, hsla(217, 100%, 50%, 1) 0%, hsla(186, 100%, 69%, 1) 100%);
+
+	background: -webkit-linear-gradient(90deg, hsla(217, 100%, 50%, 1) 0%, hsla(186, 100%, 69%, 1) 100%);
+
+	filter: progid: DXImageTransform.Microsoft.gradient( startColorstr="#0061FF", endColorstr="#60EFFF", GradientType=1 );
+	
+	color: rgb(221, 233, 221);
+	font-size: 20px;
+	font-weight: 400;
+}
+
+td{
+	margin-left: 10px;
+	color: aqua;
+	font-size: 30px;
+	font-weight: 400;
+	width: 100%;
+}
+
+input{
+	width: 95%;
+	border: 2px solid rgb(26, 82, 233);
+	border-radius: 12px;
+	padding: 5px;
+	font-size: 20px;
+	color: cornflowerblue;
+}

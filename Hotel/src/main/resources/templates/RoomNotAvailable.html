@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+	<head>
+		<link rel="stylesheet" th:href="@{/CSS/Header.css}">
+		<link rel="stylesheet" th:href="@{/CSS/Home.css}">
+		
+	</head>
+	
+	<body style="background-image: url('/Images/BlueOcean.jpg');">
+		
+		<div th:replace="Header :: header "></div>
+		  
+		<div style="display: flex; justify-content: center; align-items: center;">
+					
+				
+				<div style="border: 2px solid whitesmoke; height: 440px; border-radius: 12px; width: 30%; padding: 5px ; display: flex; justify-content: center; align-items: center; margin-top: 10%;">
+					<h1 style="color: red; font-size: xl;margin-left: 10px; display: flex; flex-direction: column; gap: 15px; justify-content: center; align-items: center;">
+						Booking Failed ! ,
+						<span style="color: whitesmoke; font-size: 35px;">No Rooms Available currently ! or try again !</span>		
+					</h1>
+				</div>
+				
+				</div>
+			
+			
+			
+		</div>
+	</body>
+</html>

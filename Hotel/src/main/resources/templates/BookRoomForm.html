@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+	<head>
+		<link rel="stylesheet"  th:href="@{/CSS/BookRoom.css}">
+		<link rel="stylesheet"  th:href="@{/CSS/Header.css}">
+	</head>
+	
+	
+	<body style="background-image: url('/Images/BlueOcean.jpg');">
+		
+		<div th:replace="Header :: header"></div>
+		
+		<div class="container">
+
+		        <form th:action="@{/Rooms/bookRoom}" th:object="${room}" method="post">
+					<div class="form-container">
+						<div class="form-heading">
+								<h1>Book-Room-Form</h1>
+						</div>
+					
+		            <table class="form-table">
+
+		                <!-- Booking Date & Time -->
+		                <tr>
+		                    <td><label>Booking Date</label></td>
+		                    <td><input type="date" th:field="*{bookingDate}" required></td>
+		                </tr>
+		                <tr>
+		                    <td><label>Booking Time</label></td>
+		                    <td><input type="time" th:field="*{bookingTime}" required></td>
+		                </tr>
+
+		                <!-- Leaving Date & Time -->
+		                <tr>
+		                    <td><label>Leaving Date</label></td>
+		                    <td><input type="date" th:field="*{leavingDate}" required></td>
+		                </tr>
+		                <tr>
+		                    <td><label>Leaving Time</label></td>
+		                    <td><input type="time" th:field="*{leavingTime}" required></td>
+		                </tr>
+
+		                <!-- Guests 1 -->
+		                <tr>
+		                    <td><label>Number of Guests</label></td>
+		                    <td><input type="number" th:field="*{guests[0].numberofGuest}" required></td>
+		                </tr>
+		                <tr>
+		                    <td><label>Guest 1 Name</label></td>
+		                    <td><input type="text" th:field="*{guests[0].name}" required></td>
+		                </tr>
+		                <tr>
+		                    <td><label>Guest 1 Age</label></td>
+		                    <td><input type="number" th:field="*{guests[0].age}" required></td>
+		                </tr>
+		                <tr>
+		                    <td><label>Guest 1 Address</label></td>
+		                    <td><input type="text" th:field="*{guests[0].address}" required></td>
+		                </tr>
+		                <tr>
+		                    <td><label>Guest 1 Contact</label></td>
+		                    <td><input type="number" th:field="*{guests[0].contactNumber}" required></td>
+		                </tr>
+
+		                <!-- Guests 2 -->
+		                <tr>
+		                    <td><label>Guest 2 Name</label></td>
+		                    <td><input type="text" th:field="*{guests[1].name}" ></td>
+		                </tr>
+		                <tr>
+		                    <td><label>Guest 2 Age</label></td>
+		                    <td><input type="number" th:field="*{guests[1].age}" ></td>
+		                </tr>
+		                <tr>
+		                    <td><label>Guest 2 Address</label></td>
+		                    <td><input type="text" th:field="*{guests[1].address}" ></td>
+		                </tr>
+		                <tr>
+		                    <td><label>Guest 2 Contact</label></td>
+		                    <td><input type="number" th:field="*{guests[1].contactNumber}" ></td>
+		                </tr>
+
+		                <!-- Submit Button -->
+		                <tr>
+		                    <td colspan="2">
+		                        <button type="submit">Book Room</button>
+		                    </td>
+		                </tr>
+
+		            </table>
+		        </form>
+		    </div>
+		</div>
+
+	</body>
+</html>

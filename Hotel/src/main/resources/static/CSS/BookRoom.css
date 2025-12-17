@@ -1,0 +1,117 @@
+/* Container for center alignment */
+.container {
+    width: 100%;
+    min-height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.form-heading{
+	border-bottom: 2px solid whitesmoke;
+	display: flex;
+	justify-content: center;
+	height: 55px;
+	width: 100x;
+	margin-bottom: 10px;
+}
+h1{
+	background: linear-gradient(90deg, hsla(33, 100%, 53%, 1) 0%, hsla(58, 100%, 68%, 1) 100%);
+		    -webkit-background-clip: text;
+		    -webkit-text-fill-color: transparent;
+		    font-weight: bold;
+			align-items: center;
+		font-size: 35px;
+	
+}
+.form-container {
+	margin-top: 5%;
+    background: rgba(255, 255, 255, 0.15);
+	background-color: rgb(62, 129, 242);
+    padding: 25px 35px;
+    border-radius: 16px;
+    width: 480px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Table */
+.form-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 12px;
+}
+
+/* Labels */
+.form-table label {
+    font-weight: 600;
+    font-size: 15px;
+    color: #ffffff;
+}
+
+/* Inputs */
+.form-table input {
+    width: 100%;
+    padding: 0px 14px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: rgba(255, 255, 255, 0.85);
+    color: #333;
+    transition: 0.3s;
+}
+
+.form-table input:focus {
+    background: white;
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+}
+
+/* Button */
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 5px;
+    font-size: 17px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    background: linear-gradient(90deg, #f7ba2c 0%, #ea5459 100%);
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(234, 84, 89, 0.5);
+}
+
+/* Two-column alignment */
+.form-table td:first-child {
+    padding-right: 15px;
+    vertical-align: middle;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    .form-container {
+        width: 95%;
+        padding: 25px;
+    }
+
+    .form-table label {
+        font-size: 14px;
+    }
+
+    .form-table input {
+        font-size: 14px;
+    }
+
+    button {
+        font-size: 15px;
+    }
+}

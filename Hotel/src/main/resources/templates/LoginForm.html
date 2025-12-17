@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <link rel="stylesheet" th:href="@{/CSS/LoginForm.css}">
+   
+</head>
+
+<body style="background-image: url('/Images/BlueOcean.jpg');">
+
+
+
+<div  class="container">
+	
+	    
+    <form th:action="@{/Users/Login}"  method="post">
+		
+		<div class="heading">
+			<h1>login-form</h1>
+		</div>
+        <table>
+
+           
+
+            
+            <tr class="tr">
+                <td><label >User Email</label></td>
+            </tr>
+            <tr class="tr">
+                <td><input type="email" name="userEmail" required></td>
+            </tr>
+
+            
+            <tr class="tr">
+                <td><label >User Password</label></td>
+            </tr>
+            <tr>
+                <td><input type="password" name="userPassword" required></td>
+            </tr>
+
+           
+            <tr class="tb">
+                <td>
+                    <button type="submit">Login</button>
+                </td>
+				
+				
+            </trclass="tr">
+
+        </table>
+    </form>
+</div>
+
+</body>
+</html>

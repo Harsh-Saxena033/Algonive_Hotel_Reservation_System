@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+	<head>
+		<link rel="stylesheet" th:href="@{/CSS/Header.css}">
+	</head>
+	
+	<body>
+		
+		<div th:fragment="header" >
+					<ul class="nav">
+					   <li><a th:href="@{/OceanBlue}">Home</a></li>
+					   <li><a th:href="@{/OceanBlue/bookroom}">Book-Room</a></li>
+					   <li><a th:href="@{/OceanBlue/cancelBooking}">Cancel-Booking</a></li>
+					   <li><a th:href="@{/Rooms/allBookings}">View-Booking</a></li>
+					   <li><a th:href="@{/Rooms/checkRooms}">AvailableRooms</a></li>
+					   <li><a th:href="@{/OceanBlue/Signup}">Signup</a></li>
+					</ul>
+				</div>
+		
+	</body>
+</html>

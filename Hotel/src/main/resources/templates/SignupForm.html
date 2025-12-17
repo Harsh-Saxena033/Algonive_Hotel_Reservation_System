@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    
+	<link rel="stylesheet" th:href="@{/CSS/Header.css}">
+	<link rel="stylesheet" th:href="@{/CSS/SignupForm.css}">
+</head>
+
+<body style="background-image: url('/Images/BlueOcean.jpg');">
+
+    <div th:replace="~{Header :: header}"></div>
+
+<div class="container">
+	
+	
+	
+    <form class="form" th:action="@{/Users/Signup}" th:object="${signup}" method="post">
+		<div class="heading">  
+			<h1>Signup-form</h1>
+		</div>
+        <table >
+
+           
+            <tr class="tr">
+                <td ><label >Enter Username</label></td>
+            </tr>
+			
+			
+            <tr class="tr">
+                <td><input type="text" th:field="*{userName}" required></td>
+            </tr>
+
+           
+            <tr class="tr">
+                <td><label >User Email</label></td>
+            </tr>
+			
+			
+            <tr class="tr">
+                <td><input type="email" th:field="*{userEmail}" required></td>
+            </tr>
+
+           
+            <tr class="tr">
+                <td><label >User Password</label></td>
+            </tr>
+			
+			
+            <tr class="tr">
+                <td><input type="password" th:field="*{userPassword}" required></td>
+            </tr>
+
+         
+            <tr class="tb">
+                <td >
+                    <button type="submit">Signup</button>
+                </td>
+            </tr>
+
+        </table>
+    </form>
+</div>
+
+</body>
+</html>
